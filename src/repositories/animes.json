@@ -1,0 +1,82 @@
+[
+  {
+    "id": "vivy",
+    "title": "Vivy - Fluorite Eye's Song",
+    "synopsis": "Uma IA cantora embarca em uma missão para evitar um futuro dominado por conflitos entre humanos e IAs.",
+    "year": 2021,
+    "protagonists": [
+      "Vivy"
+    ],
+    "genres": [
+      "Sci-Fi",
+      "Ação"
+    ]
+  },
+  {
+    "id": "violet",
+    "title": "Violet Evergarden",
+    "synopsis": "Após a guerra, Violet, uma ex-soldado, busca entender emoções humanas enquanto trabalha escrevendo cartas.",
+    "year": 2018,
+    "protagonists": [
+      "Violet Evergarden"
+    ],
+    "genres": [
+      "Drama",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "komi",
+    "title": "Komi Can't Communicate",
+    "synopsis": "Komi, uma estudante com dificuldades de comunicação, tenta realizar seu objetivo de fazer 100 amigos com a ajuda de Tadano.",
+    "year": 2021,
+    "protagonists": [
+      "Shouko Komi"
+    ],
+    "genres": [
+      "Comédia",
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "wonder-egg",
+    "title": "Wonder Egg Priority",
+    "synopsis": "Um grupo de garotas enfrenta traumas e mistérios ao protegerem outras garotas em sonhos e batalhas simbólicas.",
+    "year": 2021,
+    "protagonists": [
+      "Ai Ohto",
+      "Neiru Aonuma"
+    ],
+    "genres": [
+      "Drama",
+      "Psicológico"
+    ]
+  },
+  {
+    "id": "test-anime-x-lvn8a",
+    "title": "Test Anime X",
+    "synopsis": "Teste",
+    "year": 2025,
+    "protagonists": [
+      "Heroine"
+    ]
+  },
+  {
+    "id": "test-anime-x-lx266",
+    "title": "Test Anime X",
+    "synopsis": "Teste",
+    "year": 2025,
+    "protagonists": [
+      "Heroine"
+    ]
+  },
+  {
+    "id": "test-anime-x-purll",
+    "title": "Test Anime X",
+    "synopsis": "Teste",
+    "year": 2025,
+    "protagonists": [
+      "Heroine"
+    ]
+  }
+]
